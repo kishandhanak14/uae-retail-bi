@@ -19,6 +19,7 @@ Python, SQL (SQLite), Power BI
 - **Discounts cut profit:** margin falls from 33.6% with no discount to 5.9% at a 30% discount.
 - **Electronics loses money on deep discounts:** margin is -7.3% at discounts of 25% or more, while every other category stays profitable.
 - **Electronics is also the fastest growing category:** revenue grew 21.5% from 2024 to 2025.
+- ![Discount margin heatmap](docs/charts/02_discount_margin_heatmap.png)
 
 **Recommendation:** cap electronics discounts at 20%.
 
